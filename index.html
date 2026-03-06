@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo | Systems & FinTech</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #ffffff; color: #1a1a1a; }
+        .card-shadow { box-shadow: 0 10px 30px -15px rgba(0,0,0,0.1); transition: transform 0.3s ease; }
+        .card-shadow:hover { transform: translateY(-5px); }
+    </style>
+</head>
+<body class="antialiased">
+
+    <nav class="flex justify-between items-center px-8 py-6 border-b border-gray-100 sticky top-0 bg-white/90 backdrop-blur-md z-50">
+        <div class="font-bold text-xl tracking-widest text-blue-600 uppercase">Leo.Systems</div>
+        <div class="space-x-8 text-sm font-medium text-gray-500">
+            <a href="#about" class="hover:text-blue-600 transition">Про мене</a>
+            <a href="#projects" class="hover:text-blue-600 transition">Системи</a>
+        </div>
+    </nav>
+
+    <section id="about" class="max-w-5xl mx-auto px-6 py-24 flex flex-col items-center text-center">
+        <div class="mb-8 relative">
+            <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-gray-50 shadow-xl">
+                <img src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?q=80&w=800&auto=format&fit=crop" 
+                     alt="Leo" class="object-cover w-full h-full">
+            </div>
+            <div class="absolute -bottom-2 -right-2 bg-blue-600 text-white p-2 rounded-lg text-xs font-bold">PRO</div>
+        </div>
+
+        <h1 class="text-4xl md:text-6xl font-light text-gray-900 leading-tight">
+            Будую <span class="font-bold border-b-4 border-blue-600">надійні</span> фінансові екосистеми
+        </h1>
+        
+        <p class="mt-8 text-xl text-gray-500 max-w-2xl leading-relaxed">
+            Спеціалізуюсь на безпеці банківських шлюзів та масштабованих Backend-системах. Мій код — це математика в дії.
+        </p>
+
+        <div class="mt-12 flex gap-6">
+            <a href="#projects" class="bg-gray-900 hover:bg-blue-600 text-white px-10 py-4 rounded-md font-semibold transition shadow-lg">
+                Переглянути проєкти
+            </a>
+            <button onclick="alert('Запит на консультацію надіслано. Очікуйте відповіді на пошту.')" class="border border-gray-200 hover:border-blue-600 hover:text-blue-600 px-10 py-4 rounded-md font-semibold transition">
+                Зв’язатися
+            </button>
+        </div>
+    </section>
+
+    <section id="projects" class="bg-gray-50 py-24">
+        <div class="max-w-5xl mx-auto px-6">
+            <div class="flex items-center gap-4 mb-16">
+                <div class="h-1 w-12 bg-blue-600"></div>
+                <h2 class="text-2xl font-bold uppercase tracking-widest text-gray-400">Портфоліо систем</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-10">
+                <div class="bg-white p-8 rounded-xl card-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-6 font-bold text-xl">01</div>
+                    <h3 class="text-2xl font-bold mb-4">SecurePay Gateway</h3>
+                    <p class="text-gray-500 mb-6">Розробка платіжного шлюзу з підтримкою шифрування AES-256. Обробка понад 10к транзакцій/сек.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] bg-gray-100 px-2 py-1 rounded text-gray-600 uppercase font-bold">Node.js</span>
+                        <span class="text-[10px] bg-gray-100 px-2 py-1 rounded text-gray-600 uppercase font-bold">Redis</span>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-xl card-shadow border border-gray-100">
+                    <div class="w-12 h-12 bg-blue-50 text-blue-600 rounded-lg flex items-center justify-center mb-6 font-bold text-xl">02</div>
+                    <h3 class="text-2xl font-bold mb-4">Asset Analytics</h3>
+                    <p class="text-gray-500 mb-6">Платформа для аналізу криптовалютних активів у реальному часі за допомогою Python та React.</p>
+                    <div class="flex gap-2">
+                        <span class="text-[10px] bg-gray-100 px-2 py-1 rounded text-gray-600 uppercase font-bold">Python</span>
+                        <span class="text-[10px] bg-gray-100 px-2 py-1 rounded text-gray-600 uppercase font-bold">AWS</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-12 text-center text-gray-400 text-sm">
+        <p>© 2026 Leo Systems Portfolio • Створено для проєкту Віртуальне портфоліо</p>
+    </footer>
+
+</body>
+</html>
